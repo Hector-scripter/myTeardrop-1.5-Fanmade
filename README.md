@@ -16,9 +16,9 @@ a myteardrop mod that shows unused/work in progress parts ingame! such as: Drop 
 * Cargame2
 
 # Extras
-* Droplet whell 2
+* Droplet wheel 2
 * Costume display
-* Droplet whell 3
+* Droplet wheel 3
 * Island banner (crashes the game)
 * Old Drop Dodge
 * Animation viewer
@@ -34,4 +34,4 @@ a myteardrop mod that shows unused/work in progress parts ingame! such as: Drop 
 * infinite coins
 
 # Costumes
-* ALL costumes are automaticly unlocked
+* ALL costumes are automatically unlocked
