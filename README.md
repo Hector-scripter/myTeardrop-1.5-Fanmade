@@ -1,4 +1,9 @@
 # myTeardrop 1.5
+
+<a href="https://github.com/Hector-scripter/myTeardrop-1.5-Fanmade/releases/download/Initial-realease/myTeardrop.1.5.zip">
+  <img src="./Download_button_unused.webp" alt="Download" width="400" />
+</a>
+
 a myteardrop mod that shows unused/work in progress parts ingame! such as: Drop Dodge, Cargame, unused costumes and more! (launch this using https://notmyownteardrop.xyz/launchergreen)
 
 # Minigames
